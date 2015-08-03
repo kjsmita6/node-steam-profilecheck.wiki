@@ -9,7 +9,7 @@ Once it is required, you must instantiate it. You do this by typing after it
 ```javascript
 var Bot = new ProfileCheck(username, password, options);
 ```
-Where `username` is your steam login name, password is the password, and options is an object that matches the information in the table below.
+Where `username` is your steam login name, `password` is the password, and `options` is an object that matches the information in the table below:
 
 Option Name | Usage| Type | Default Value | Required
 ------------|------|------|---------------|---------
