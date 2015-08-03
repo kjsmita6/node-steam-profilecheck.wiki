@@ -15,7 +15,7 @@ Option Name | Usage| Type | Default Value | Required
 ------------|------|------|---------------|---------
 guardCode   | Steam guard code received by email | String | None | If no sentryfile, yes
 gamesPlayed | Array of appIDs to idle in | Integer | None | No
-sentryfile | Name of the sentry (ssfn) file that is generated to store steamguard information | String | None | No
+sentryfile | Name of the sentry (ssfn) file that is generated to store steamguard information | String | username.sentry | No
 steamrep | Whether to look up a steamID in steamrep | Boolean | True | No
 log_colorize | Whether to colorize the console output | Boolean | True | No
 log_timestamp | Whether to put timestamps in the console | Boolean | True | No
